@@ -13,6 +13,10 @@ export default function NavBar() {
 
     useEffect(() => {
         const handleScroll = () => {
+            if (window.scrollY <= 0) {
+                setActiveSection(null)
+                return
+            }
             // La última sección puede no llegar arriba: al final de la página cuenta como activa.
             const { scrollHeight } = document.documentElement
             if (window.innerHeight + window.scrollY >= scrollHeight - 2) {
