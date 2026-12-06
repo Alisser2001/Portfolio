@@ -31,7 +31,7 @@ function ProjectLink({ href, children }) {
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex-1 inline-flex items-center justify-center px-4 py-2 text-sm font-medium bg-transparent border border-blue-400 rounded-lg hover:bg-blue-600 hover:text-white transition-colors duration-200"
+            className="flex-1 inline-flex items-center justify-center px-4 py-2 text-sm font-medium bg-transparent border border-blue-400 rounded-lg hover:bg-blue-600 hover:text-white group-hover:outline-blue-600 transition-colors duration-200"
         >
             {children}
         </Link>
@@ -40,14 +40,14 @@ function ProjectLink({ href, children }) {
 
 export default function ProjectCard({ project }) {
     return (
-        <div className="group backdrop-blur-sm rounded-xl shadow-lg hover:shadow-2xl cursor-pointer transition-all duration-300 hover:bg-white hover:-translate-y-2 border border-blue-400 text-blue-400 hover:text-blue-600">
+        <div className="group backdrop-blur-sm rounded-xl shadow-lg hover:shadow-2xl cursor-pointer transition-all duration-300 hover:bg-white motion-safe:hover:-translate-y-2 border border-blue-400 text-blue-400 hover:text-blue-600">
             <div className="relative overflow-hidden rounded-t-xl">
                 <Image
                     src={project.img}
                     alt={project.title}
                     width={400}
                     height={200}
-                    className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
+                    className="w-full h-48 object-cover transition-transform duration-300 motion-safe:group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </div>

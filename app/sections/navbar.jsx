@@ -35,7 +35,7 @@ export default function NavBar() {
 
     const showNav = useScrollDirection();
     return (
-        <nav className={`flex flex-row w-full h-20 justify-center items-center transition-transform duration-300 fixed bg-background z-50 shadow-[0_10px_20px_-2px_#101010] ${showNav || isMenuOpen ? 'transform translate-y-0' : 'transform -translate-y-24'}`}>
+        <nav className={`flex flex-row w-full h-20 justify-center items-center transition-transform duration-300 fixed bg-background z-50 [&:has(:focus-visible)]:translate-y-0 motion-reduce:translate-y-0 shadow-[0_10px_20px_-2px_#101010] ${showNav || isMenuOpen ? 'transform translate-y-0' : 'transform -translate-y-24'}`}>
             <Logo />
             <Options activeSection={activeSection} />
             <ResumeButton />

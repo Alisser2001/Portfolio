@@ -18,7 +18,7 @@ export default function Experience() {
                     role="tabpanel"
                     aria-labelledby={`experience-tab-${experience.indexOf(selectedJob)}`}
                     tabIndex={0}
-                    className="flex flex-col justify-center items-center h-auto w-full md:w-[65%] focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400 focus-visible:outline-offset-4"
+                    className="flex flex-col justify-center items-center h-auto w-full md:w-[65%] focus-visible:outline-offset-4"
                 >
                     <Description key={selectedJob.company} job={selectedJob} />
                 </section>

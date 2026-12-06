@@ -5,17 +5,17 @@ export default function Description() {
     return (
         <div className="flex flex-col-reverse lg:flex-row justify-between items-center lg:items-start gap-12 w-full">
             <div className="lg:col-span-2 space-y-6">
-                <p className="text-gray-400 text-lg leading-relaxed">
+                <p className="text-gray-200 text-lg leading-relaxed">
                     Full stack web developer with focus on back end development. I am a proactive person, with a strong
                     orientation towards continuous learning and the search for innovative solutions. I am motivated by setting
                     clear goals and acquiring new knowledge to optimize my skills.
                 </p>
-                <p className="text-gray-400 text-lg leading-relaxed">
+                <p className="text-gray-200 text-lg leading-relaxed">
                     I bring value to projects by combining up-to-date technology and an effective approach to solving
                     challenges. My experience spans across multiple programming languages and frameworks, with a particular
                     emphasis on creating robust backend systems and RESTful APIs.
                 </p>
-                <div className="flex flex-wrap gap-2 mt-6">
+                <ul className="flex flex-wrap gap-2 mt-6">
                     {technologies.map((skill) => (
                         <li
                             key={skill}
@@ -23,7 +23,7 @@ export default function Description() {
                             {skill}
                         </li>
                     ))}
-                </div>
+                </ul>
             </div>
             <div className="flex justify-center lg:justify-end">
                 <div className="relative group">

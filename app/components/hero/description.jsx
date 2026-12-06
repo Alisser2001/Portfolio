@@ -16,7 +16,7 @@ export default function Description() {
             </OffsetButton>
             <div className="flex space-x-3">
                 {SOCIAL_LINKS.map(({ href, label, Icon }) => (
-                    <a key={href} href={href} aria-label={label} className="text-gray-400 hover:text-blue-400 transition-colors">
+                    <a key={href} href={href} aria-label={label} className="inline-flex text-gray-300 hover:text-blue-400 transition-colors">
                         <Icon size={32} />
                     </a>
                 ))}

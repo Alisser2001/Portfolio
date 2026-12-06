@@ -30,7 +30,7 @@ export default function Options({ jobs, selectedJob, onSelect }) {
                             tabIndex={isSelected ? 0 : -1}
                             onClick={() => onSelect(job)}
                             onKeyDown={(event) => handleKeyDown(event, index)}
-                            className={`rounded-lg md:rounded-none flex flex-row shrink-0 w-auto md:w-full min-w-max md:min-w-0 h-auto py-3 px-5 text-left font-bold text-lg cursor-pointer hover:bg-blue-400 hover:bg-opacity-30 whitespace-nowrap md:whitespace-normal focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400 focus-visible:-outline-offset-2 ${isSelected ? "bg-blue-400 bg-opacity-30 md:border-l-4 border-b-0 border-blue-400 md:border-l-blue-400 text-blue-400" : ""}`}
+                            className={`rounded-lg md:rounded-none flex flex-row shrink-0 w-auto md:w-full min-w-max md:min-w-0 h-auto py-3 px-5 text-left font-bold text-lg cursor-pointer hover:bg-blue-400 hover:bg-opacity-20 whitespace-nowrap md:whitespace-normal focus-visible:-outline-offset-2 ${isSelected ? "bg-blue-400 bg-opacity-20 md:border-l-4 border-b-0 border-blue-400 md:border-l-blue-400 text-blue-400" : ""}`}
                         >
                             {job.company}
                         </button>

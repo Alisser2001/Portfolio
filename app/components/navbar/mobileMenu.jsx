@@ -4,8 +4,6 @@ import OffsetButton from "../offsetButton";
 import { CloseIcon, MenuIcon } from "../icons";
 import { NAV_ITEMS } from "./navItems";
 
-const FOCUS_CLASS = "focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400";
-
 export default function MobileMenu({ activeSection, isOpen, onOpenChange }) {
     const containerRef = useRef(null);
 
@@ -16,14 +14,19 @@ export default function MobileMenu({ activeSection, isOpen, onOpenChange }) {
             onOpenChange(false);
             containerRef.current.querySelector("button").focus();
         };
+        const handlePointerDown = (event) => {
+            if (!containerRef.current.contains(event.target)) onOpenChange(false);
+        };
         // Al pasar a escritorio el menú deja de existir: se cierra.
         const desktop = window.matchMedia("(min-width: 1024px)");
         const handleResize = () => desktop.matches && onOpenChange(false);
         document.addEventListener("keydown", handleKeyDown);
         desktop.addEventListener("change", handleResize);
+        document.addEventListener("pointerdown", handlePointerDown);
         return () => {
             document.removeEventListener("keydown", handleKeyDown);
             desktop.removeEventListener("change", handleResize);
+            document.removeEventListener("pointerdown", handlePointerDown);
         };
     }, [isOpen, onOpenChange]);
 
@@ -32,7 +35,7 @@ export default function MobileMenu({ activeSection, isOpen, onOpenChange }) {
             <OffsetButton
                 as="button"
                 type="button"
-                className={`w-12 ${FOCUS_CLASS} focus-visible:outline-offset-4`}
+                className="w-12"
                 aria-label="Menu"
                 aria-expanded={isOpen}
                 aria-controls="mobile-menu"
@@ -48,7 +51,7 @@ export default function MobileMenu({ activeSection, isOpen, onOpenChange }) {
                                 href={`#${id}`}
                                 onClick={() => onOpenChange(false)}
                                 aria-current={activeSection === id ? "true" : undefined}
-                                className={`flex items-center h-12 px-5 hover:text-blue-400 ${FOCUS_CLASS} focus-visible:-outline-offset-2 ${activeSection === id ? "text-blue-400" : "text-gray-100"}`}
+                                className={`flex items-center h-12 px-5 hover:text-blue-400 focus-visible:-outline-offset-2 ${activeSection === id ? "text-blue-400" : "text-gray-100"}`}
                             >
                                 <span className="text-blue-400">{number}</span>{label}
                             </a>
