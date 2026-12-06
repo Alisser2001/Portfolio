@@ -5,10 +5,11 @@
 @layer base {
     a:focus-visible,
     button:focus-visible,
+    summary:focus-visible,
     input:focus-visible,
     textarea:focus-visible,
     [tabindex]:focus-visible {
-        outline: 2px solid theme("colors.blue.400");
+        outline: 2px solid theme("colors.accent");
         outline-offset: 2px;
     }
 }
@@ -33,7 +34,8 @@ body {
     margin: 0;
     padding: 0;
     background-color: theme("colors.background");
-    font-family: var(--font-jetbrains), "Fira Code", monospace;
+    color: theme("colors.fg.DEFAULT");
+    font-family: theme("fontFamily.sans");
     display: flex;
     flex-direction: column;
     justify-content: start;
@@ -67,8 +69,8 @@ textarea::-webkit-scrollbar-button {
 
 body::-webkit-scrollbar-thumb,
 textarea::-webkit-scrollbar-thumb {
-    background-color: theme("colors.gray.400");
+    background-color: theme("colors.fg.3");
     border-radius: 20px;
-    border: 2px solid theme("colors.gray.400");
+    border: 2px solid theme("colors.fg.3");
     margin: 1vw;
 }

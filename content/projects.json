@@ -2,10 +2,11 @@
     {
         "img": "/Ruufe.png",
         "title": "RUUFE",
+        "featured": true,
         "description": "Warehouse management web app. I built its inventory management features and integrated them with Shopify to streamline operations.",
         "techs": [
-            "Typescript",
-            "NextJs",
+            "TypeScript",
+            "Next.js",
             "Supabase",
             "Shopify"
         ]
@@ -13,11 +14,12 @@
     {
         "img": "/Facemark.png",
         "title": "Facemark",
+        "featured": true,
         "description": "Employee time tracking with facial recognition: automated clock-in and clock-out with AWS Rekognition, attendance metrics and real-time monitoring.",
         "link": "https://facemark.vercel.app/",
         "techs": [
-            "Typescript",
-            "NextJs",
+            "TypeScript",
+            "Next.js",
             "Supabase",
             "AWS Rekognition"
         ]
@@ -27,7 +29,7 @@
         "title": "GioGroupe",
         "description": "Mobile app for running catering and cocktail events: clients, staff, scheduling, pricing, reports and user administration.",
         "techs": [
-            "Typescript",
+            "TypeScript",
             "Expo",
             "React Native",
             "Supabase"
@@ -36,11 +38,12 @@
     {
         "img": "/Papeleo.png",
         "title": "Papeleo",
+        "featured": true,
         "description": "Web platform to create and customize documents from templates, with a document editor, template management and OpenAI-powered processing.",
         "link": "https://www.papeleo.co/",
         "techs": [
-            "Typescript",
-            "NextJs",
+            "TypeScript",
+            "Next.js",
             "Supabase",
             "OpenAI"
         ]
@@ -51,8 +54,8 @@
         "description": "Financial analysis app: upload data, explore it with interactive charts, pivot tables and filters, and export it.",
         "link": "https://inver-jara.vercel.app",
         "techs": [
-            "Javascript",
-            "NextJs",
+            "JavaScript",
+            "Next.js",
             "Prisma",
             "PostgreSQL"
         ]
@@ -64,7 +67,7 @@
         "repo": "https://github.com/riverofrancisco/DL",
         "link": "https://devslearning.vercel.app",
         "techs": [
-            "Typescript",
+            "TypeScript",
             "React",
             "Sequelize",
             "PostgreSQL"
@@ -76,10 +79,10 @@
         "description": "Online store to manage products, place orders and serve high-resolution images. I contributed to its Next.js front end and NestJS back end.",
         "link": "https://tripboysgang.vercel.app",
         "techs": [
-            "Typescript",
-            "NextJs",
-            "NestJs",
-            "Tailwind"
+            "TypeScript",
+            "Next.js",
+            "NestJS",
+            "Tailwind CSS"
         ]
     },
     {
@@ -89,10 +92,10 @@
         "repo": "https://github.com/Alisser2001/Clone-Google-Translate",
         "link": "https://clone-google-translate.vercel.app",
         "techs": [
-            "Typescript",
+            "TypeScript",
             "React",
-            "ViteJs",
-            "Tailwind"
+            "Vite",
+            "Tailwind CSS"
         ]
     },
     {
@@ -102,7 +105,7 @@
         "repo": "https://github.com/Alisser2001/Weather-App-Deploy",
         "link": "https://weather-app-deploy-blue.vercel.app",
         "techs": [
-            "Javascript",
+            "JavaScript",
             "React",
             "Redux",
             "CSS"

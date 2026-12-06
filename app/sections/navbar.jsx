@@ -8,11 +8,15 @@ import MobileMenu from "../components/navbar/mobileMenu";
 import { NAV_ITEMS } from "../components/navbar/navItems";
 
 export default function NavBar() {
-    const [activeSection, setActiveSection] = useState(NAV_ITEMS[0].id);
+    const [activeSection, setActiveSection] = useState(null);
     const [isMenuOpen, setMenuOpen] = useState(false);
 
     useEffect(() => {
         const handleScroll = () => {
+            if (window.scrollY <= 0) {
+                setActiveSection(null)
+                return
+            }
             // La última sección puede no llegar arriba: al final de la página cuenta como activa.
             const { scrollHeight } = document.documentElement
             if (window.innerHeight + window.scrollY >= scrollHeight - 2) {
@@ -28,14 +32,20 @@ export default function NavBar() {
                 return false
             })
             if (current) setActiveSection(current.id)
+            // En el hero, antes de la primera sección, no hay enlace activo.
+            else if (document.getElementById(NAV_ITEMS[0].id)?.getBoundingClientRect().top > 100) setActiveSection(null)
         }
+        const frame = requestAnimationFrame(handleScroll)
         window.addEventListener("scroll", handleScroll)
-        return () => window.removeEventListener("scroll", handleScroll)
+        return () => {
+            cancelAnimationFrame(frame)
+            window.removeEventListener("scroll", handleScroll)
+        }
     }, []);
 
     const showNav = useScrollDirection();
     return (
-        <nav className={`flex flex-row w-full h-20 justify-center items-center transition-transform duration-300 fixed bg-background z-50 [&:has(:focus-visible)]:translate-y-0 motion-reduce:translate-y-0 shadow-nav ${showNav || isMenuOpen ? 'transform translate-y-0' : 'transform -translate-y-24'}`}>
+        <nav className={`flex flex-row w-full h-20 justify-center items-center transition-transform duration-200 fixed bg-background border-b border-line z-50 [&:has(:focus-visible)]:translate-y-0 motion-reduce:translate-y-0 ${showNav || isMenuOpen ? 'transform translate-y-0' : 'transform -translate-y-24'}`}>
             <Logo />
             <Options activeSection={activeSection} />
             <ResumeButton />

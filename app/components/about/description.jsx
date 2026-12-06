@@ -1,34 +1,37 @@
 import Image from "next/image";
 import technologies from "../../../content/technologies.json";
-import { TAG_CLASS } from "../tagClass";
 
 export default function Description() {
     return (
-        <div className="flex flex-col-reverse lg:flex-row justify-between items-center lg:items-start gap-12 w-full">
-            <div className="lg:col-span-2 space-y-6">
-                <p className="text-gray-200 text-lg leading-relaxed">
+        <div className="flex flex-col lg:flex-row lg:justify-between gap-8 lg:gap-16 w-full">
+            <div className="order-2 lg:order-1 max-w-2xl">
+                <p className="text-fg-2 text-lg leading-relaxed">
                     I have over 4 years of experience building applications, APIs and distributed architectures. My work covers CI/CD, infrastructure as code with Terraform, observability and security, as well as generative AI projects with Azure AI Foundry. I care about software that stays maintainable and scalable.
                 </p>
-                <ul className="flex flex-wrap gap-2 mt-6">
-                    {technologies.map((skill) => (
-                        <li
-                            key={skill}
-                            className={`${TAG_CLASS} px-4 py-1.5 text-sm md:text-base`}>
-                            {skill}
-                        </li>
+                <dl className="flex flex-col gap-4 mt-8">
+                    {technologies.map(({ group, items }) => (
+                        <div key={group} className="flex flex-col sm:flex-row gap-1 sm:gap-6">
+                            <dt className="sm:w-28 shrink-0 text-sm text-fg-3">{group}</dt>
+                            <dd>
+                                <ul className="flex flex-wrap gap-x-4 gap-y-1 font-mono text-sm text-fg-2">
+                                    {items.map((item) => (
+                                        <li key={item}>{item}</li>
+                                    ))}
+                                </ul>
+                            </dd>
+                        </div>
                     ))}
-                </ul>
+                </dl>
             </div>
-            <div className="flex justify-center lg:justify-end">
-                <div className="w-72 h-72 sm:w-80 sm:h-80 rounded-lg overflow-hidden border-2 border-blue-400/30">
-                    <Image
-                        src="/perfil.jpg"
-                        alt="Estiven Muñoz"
-                        width={320}
-                        height={320}
-                        className="w-full h-full object-cover"
-                    />
-                </div>
+            <div className="order-1 lg:order-2 shrink-0 w-24 h-24 lg:w-40 lg:h-40 overflow-hidden rounded-xl border border-line-strong">
+                <Image
+                    src="/perfil.jpg"
+                    alt="Estiven Muñoz"
+                    width={320}
+                    height={320}
+                    sizes="160px"
+                    className="w-full h-full object-cover saturate-[.7] brightness-90"
+                />
             </div>
         </div>
     )

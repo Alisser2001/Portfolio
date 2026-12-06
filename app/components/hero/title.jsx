@@ -1,9 +1,9 @@
 export default function Title() {
     return (
-        <div>
-            <h1 className='text-5xl sm:text-6xl lg:text-7xl font-black mb-5 text-left animate-fade-bottom-y-2' style={{ animationDelay: ".8s" }}>Estiven Muñoz</h1>
-            <p className='text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-300 xl:mb-5 text-left text-balance animate-fade-bottom-y-3' style={{ animationDelay: ".8s" }}>I build backend and cloud systems.</p>
-            <p className='lg:w-4/5 text-gray-200 text-lg mt-5 text-left leading-relaxed animate-fade-bottom-y-4' style={{ animationDelay: ".8s" }}>
+        <div className="w-full">
+            <h1 className='text-5xl sm:text-6xl min-[1400px]:text-7xl font-semibold tracking-[-0.025em] mb-4 text-left animate-enter'>Estiven Muñoz</h1>
+            <p className='text-2xl sm:text-3xl text-fg text-left text-balance animate-enter' style={{ animationDelay: "60ms" }}>I build backend and cloud systems.</p>
+            <p className='max-w-xl text-fg-2 text-lg mt-5 text-left leading-relaxed animate-enter' style={{ animationDelay: "120ms" }}>
                 Software developer focused on APIs, microservices and cloud solutions on Microsoft Azure, with experience building web and mobile apps.
             </p>
         </div>

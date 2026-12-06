@@ -1,1 +1,1 @@
-export const TAG_CLASS = "inline-flex items-center rounded-full border border-gray-600 font-medium text-gray-200";
+export const TAG_CLASS = "inline-flex items-center rounded-md border border-line-strong font-mono text-fg-2";
