@@ -1,13 +1,18 @@
 import { useEffect, useState } from "react";
 
 export function useIsVisible(ref) {
-    const [isIntersecting, setIntersecting] = useState(false);
+    const [shouldReveal, setShouldReveal] = useState(false);
 
     useEffect(() => {
+        let isFirstCheck = true;
         const observer = new IntersectionObserver(([entry]) => {
-            setIntersecting(entry.isIntersecting)
-        }
-        );
+            // Lo que ya se ve al cargar no se anima: ocultarlo causaría un parpadeo.
+            if (entry.isIntersecting) {
+                if (!isFirstCheck) setShouldReveal(true);
+                observer.disconnect();
+            }
+            isFirstCheck = false;
+        });
 
         observer.observe(ref.current);
         return () => {
@@ -15,5 +20,5 @@ export function useIsVisible(ref) {
         };
     }, [ref]);
 
-    return isIntersecting;
+    return shouldReveal;
 }

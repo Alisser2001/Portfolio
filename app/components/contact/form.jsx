@@ -24,14 +24,14 @@ export default function Form() {
                 Get In Touch...
             </h1>
             <section className="flex flex-row w-full h-auto justify-center items-start flex-wrap mb-8">
-                <div className="flex flex-col justify-center items-start h-44 w-full md:w-1/2 mb-2">
+                <div className="flex flex-col justify-center items-start w-full md:w-1/2 mb-2">
                     <label htmlFor="username" className={`${LABEL_CLASS} w-full md:w-[95%]`}>Name</label>
                     <input type="text" id="username" {...register("user_name")} required placeholder="Your name" className={`${FIELD_CLASS} mb-5 w-full md:w-[95%]`} />
                     <label htmlFor="useremail" className={`${LABEL_CLASS} w-full md:w-[95%]`}>Email</label>
                     <input type="email" id="useremail" {...register("user_email")} required placeholder="Yourmail@company.com" className={`${FIELD_CLASS} mb-5 w-full md:w-[95%]`} />
                 </div>
-                <section className="hidden md:flex flex-row justify-center items-center w-1/2 mt-2 h-44">
-                    <p className="text-gray-400 text-lg w-[95%] max-w-2xl mx-auto leading-relaxed">
+                <section className="flex flex-row justify-center items-center order-first md:order-none md:self-center w-full md:w-1/2 mb-6 md:mb-0">
+                    <p className="text-gray-400 text-lg w-full md:w-[95%] max-w-2xl mx-auto leading-relaxed">
                         I am currently looking for new opportunities, and my inbox is always open to interesting conversations. If you have any proposals, questions, or simply want to say hello, I would be delighted to hear from you and will happily get back to you as soon as possible!
                     </p>
                 </section>

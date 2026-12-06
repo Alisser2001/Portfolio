@@ -29,7 +29,7 @@ export default function Description() {
                 <div className="relative group">
                     <div className="absolute -inset-4 bg-blue-400/20 rounded-lg blur-lg group-hover:blur-xl transition-all duration-300"></div>
                     <div className="relative">
-                        <div className="w-80 h-80 rounded-lg overflow-hidden border-2 border-blue-400/30 group-hover:border-blue-400/50 transition-colors">
+                        <div className="w-72 h-72 sm:w-80 sm:h-80 rounded-lg overflow-hidden border-2 border-blue-400/30 group-hover:border-blue-400/50 transition-colors">
                             <Image
                                 src="/perfil.jpg"
                                 alt="Estiven Muñoz"

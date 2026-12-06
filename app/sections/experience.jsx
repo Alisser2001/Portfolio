@@ -13,7 +13,13 @@ export default function Experience() {
             <SectionHeading number="03." title="Where I’ve Worked" />
             <div className="flex flex-col md:flex-row justify-between items-start w-full h-auto">
                 <Options jobs={experience} selectedJob={selectedJob} onSelect={setSelectedJob} />
-                <section className="flex flex-col justify-center items-center h-auto w-full md:w-[65%]">
+                <section
+                    id="experience-panel"
+                    role="tabpanel"
+                    aria-labelledby={`experience-tab-${experience.indexOf(selectedJob)}`}
+                    tabIndex={0}
+                    className="flex flex-col justify-center items-center h-auto w-full md:w-[65%] focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400 focus-visible:outline-offset-4"
+                >
                     <Description key={selectedJob.company} job={selectedJob} />
                 </section>
             </div>
