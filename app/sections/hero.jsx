@@ -5,10 +5,10 @@ import Technologies from "../components/hero/technologies";
 // Cabecera en fila (foto + nombre y lema); debajo, presentación a la izquierda y tecnologías en una tarjeta.
 // Desde lg: columna izquierda = cabecera + párrafo (dos filas); la tarjeta ocupa las dos filas y se estira a su alto.
 // En móvil todo va en una columna: foto, nombre, lema, párrafo y tecnologías.
-// -mb-12 acorta el hueco hasta la sección siguiente (mt-32 → 80px).
+// Móvil y tablet: -mb-12 acorta el hueco hasta la sección siguiente (80px). Desde lg: 104px bajo la navbar (80px) y el hueco normal (mt-32) hasta la siguiente.
 export default function Hero() {
     return (
-        <Section id="hero" spacing="pt-28 lg:pt-[8.25rem] -mb-12">
+        <Section id="hero" spacing="pt-28 lg:pt-[11.5rem] -mb-12 lg:mb-0">
             <div className="grid w-full gap-x-12 gap-y-8 lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-y-12 xl:gap-y-8">
                 <header className="flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-6 lg:items-start lg:col-start-1 lg:row-start-1">
                     <div className="w-24 lg:w-20 xl:w-24 shrink-0 aspect-square overflow-hidden rounded-xl border border-line-strong animate-enter">
