@@ -15,7 +15,7 @@ export default function Details() {
                 Get In Touch…
             </h3>
             <p className="text-gray-200 text-lg leading-relaxed mb-8">
-                I am currently looking for new opportunities, and my inbox is always open to interesting conversations. If you have any proposals, questions, or simply want to say hello, I would be delighted to hear from you and will happily get back to you as soon as possible!
+                I&apos;m open to new opportunities. If you have a project, a question or just want to say hello, send me an email.
             </p>
             <p className="max-w-full break-all text-lg sm:text-2xl font-bold text-gray-100 mb-8">
                 {EMAIL}

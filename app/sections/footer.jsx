@@ -6,7 +6,7 @@ export default function Footer() {
                     <p className="text-gray-300 font-mono text-sm flex items-center justify-center">
                         Designed and Built by<span className="text-blue-400 ml-1">&nbsp;Alidev</span>
                     </p>
-                    <p className="text-gray-300 text-xs mt-2">© 2025 Estiven Muñoz. All rights reserved.</p>
+                    <p className="text-gray-300 text-xs mt-2">© {new Date().getFullYear()} Estiven Muñoz</p>
                 </div>
             </div>
         </footer>
