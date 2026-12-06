@@ -67,8 +67,8 @@ textarea::-webkit-scrollbar-button {
 
 body::-webkit-scrollbar-thumb,
 textarea::-webkit-scrollbar-thumb {
-    background-color: #6a6a6a;
+    background-color: theme("colors.gray.400");
     border-radius: 20px;
-    border: 2px solid #6a6a6a;
+    border: 2px solid theme("colors.gray.400");
     margin: 1vw;
 }

@@ -10,7 +10,7 @@ export default function Experience() {
     const [selectedJob, setSelectedJob] = useState(experience[0]);
     return (
         <RevealSection id="experience">
-            <SectionHeading number="03." title="Where I’ve Worked" />
+            <SectionHeading title="Where I’ve Worked" />
             <div className="flex flex-col md:flex-row justify-between items-start w-full h-auto">
                 <Options jobs={experience} selectedJob={selectedJob} onSelect={setSelectedJob} />
                 <section

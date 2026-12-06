@@ -8,10 +8,11 @@ const LABEL_CLASS = "flex justify-start items-center text-xl font-semibold text-
 const FIELD_CLASS = "text-gray-900 placeholder:text-gray-400 min-h-[44px] py-2 px-3 rounded-xl";
 
 export default function Form() {
-    const { register, handleSubmit, formState: { isSubmitting } } = useForm();
+    const { register, handleSubmit, reset, formState: { isSubmitting } } = useForm();
     const submitNewMessage = async (data) => {
         try {
             await sendEmail(data);
+            reset();
             toast.success("Email was sent successfully");
         } catch (error) {
             console.error(error);

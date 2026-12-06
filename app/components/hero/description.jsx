@@ -1,5 +1,5 @@
 import OffsetButton from "../offsetButton";
-import { ArrowRightIcon, GithubIcon, LinkedinIcon, MailIcon } from "../icons";
+import { GithubIcon, LinkedinIcon, MailIcon } from "../icons";
 
 const SOCIAL_LINKS = [
     { href: "https://github.com/Alisser2001", label: "GitHub", Icon: GithubIcon },
@@ -12,7 +12,6 @@ export default function Description() {
         <div className="w-full h-auto flex flex-row flex-wrap justify-start items-center gap-3 animate-fade-bottom-y-5 mt-8" style={{ animationDelay: ".8s" }}>
             <OffsetButton href="https://alidev-certificates.vercel.app/" target="_blank" className="w-56 text-xl">
                 Certificates
-                <ArrowRightIcon className="ml-2" />
             </OffsetButton>
             <div className="flex space-x-3">
                 {SOCIAL_LINKS.map(({ href, label, Icon }) => (

@@ -1,3 +1,5 @@
+const SHADE = "#101010";
+
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: ["./app/**/*.{js,jsx}"],
@@ -33,8 +35,12 @@ module.exports = {
       fontFamily: {
         mono: ["var(--font-jetbrains)", "Fira Code", "monospace"],
       },
+      boxShadow: {
+        nav: `0 10px 20px -2px ${SHADE}`,
+      },
       colors: {
         background: "#161616",
+        shade: SHADE,
         gray: {
           900: "#0a0a0a",
           800: "#1a1a1a",

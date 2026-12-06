@@ -45,7 +45,7 @@ export default function MobileMenu({ activeSection, isOpen, onOpenChange }) {
             </OffsetButton>
             <div id="mobile-menu" hidden={!isOpen} className="absolute top-full left-0 w-full bg-background border-b border-blue-400">
                 <ul className="flex flex-col font-semibold text-lg">
-                    {NAV_ITEMS.map(({ id, number, label }) => (
+                    {NAV_ITEMS.map(({ id, label }) => (
                         <li key={id}>
                             <a
                                 href={`#${id}`}
@@ -53,7 +53,7 @@ export default function MobileMenu({ activeSection, isOpen, onOpenChange }) {
                                 aria-current={activeSection === id ? "true" : undefined}
                                 className={`flex items-center h-12 px-5 hover:text-blue-400 focus-visible:-outline-offset-2 ${activeSection === id ? "text-blue-400" : "text-gray-100"}`}
                             >
-                                <span className="text-blue-400">{number}</span>{label}
+                                {label}
                             </a>
                         </li>
                     ))}
