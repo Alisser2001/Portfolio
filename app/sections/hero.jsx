@@ -1,29 +1,39 @@
 import Image from "next/image";
 import Section from "../components/section";
-import Title from "../components/hero/title";
 import Description from "../components/hero/description";
+import Technologies from "../components/hero/technologies";
 
-// La foto va encima del texto en móvil (pequeña, sin alargar el hero) y a la derecha desde lg.
-// En el DOM el texto va primero, para que el orden de lectura empiece por el nombre.
+// Cabecera en fila (foto + nombre y lema); debajo, presentación a la izquierda y tecnologías en una tarjeta.
+// En móvil todo va en una columna: foto, nombre, lema, párrafo, botones y tecnologías.
+// -mb-12 acorta el hueco hasta la sección siguiente (mt-32 → 80px).
 export default function Hero() {
     return (
-        <Section id="hero" spacing="md:pt-20 pt-28 lg:pt-36" className="min-h-[80dvh] lg:min-h-0">
-            <div className="grid w-full gap-8 lg:grid-cols-2 lg:items-center lg:gap-x-12">
-                <div className="order-2 lg:order-1">
-                    <Title />
+        <Section id="hero" spacing="pt-28 lg:pt-[8.25rem] -mb-12">
+            <div className="grid w-full gap-x-12 gap-y-8 lg:grid-cols-2">
+                <header className="flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-6 lg:col-span-2">
+                    <div className="w-24 shrink-0 aspect-square overflow-hidden rounded-xl border border-line-strong animate-enter">
+                        <Image
+                            src="/perfil.jpg"
+                            alt="Portrait of Estiven Muñoz, with curly dark hair and a black shirt, against a blue background"
+                            width={496}
+                            height={503}
+                            sizes="96px"
+                            priority
+                            className="w-full h-full object-cover saturate-[.7] brightness-90"
+                        />
+                    </div>
+                    <div>
+                        <h1 className="text-5xl sm:text-6xl font-semibold tracking-[-0.025em] mb-2 animate-enter">Estiven Muñoz</h1>
+                        <p className="text-2xl sm:text-3xl text-fg animate-enter" style={{ animationDelay: "60ms" }}>I build backend and cloud systems.</p>
+                    </div>
+                </header>
+                <div>
+                    <p className="max-w-xl text-fg-2 text-lg leading-relaxed animate-enter" style={{ animationDelay: "120ms" }}>
+                        Software developer with over 4 years of experience building APIs, microservices and distributed architectures, mostly on Microsoft Azure, plus web and mobile apps. My work covers CI/CD, infrastructure as code with Terraform, observability, security and generative AI with Azure AI Foundry. I care about software that stays maintainable and scalable.
+                    </p>
                     <Description />
                 </div>
-                <div className="order-1 lg:order-2 lg:justify-self-end shrink-0 w-24 sm:w-28 lg:w-60 aspect-square overflow-hidden rounded-xl border border-line-strong animate-enter" style={{ animationDelay: "240ms" }}>
-                    <Image
-                        src="/perfil.jpg"
-                        alt="Portrait of Estiven Muñoz, with curly dark hair and a black shirt, against a blue background"
-                        width={496}
-                        height={503}
-                        sizes="(min-width: 1024px) 240px, (min-width: 640px) 112px, 96px"
-                        priority
-                        className="w-full h-full object-cover saturate-[.7] brightness-90"
-                    />
-                </div>
+                <Technologies />
             </div>
         </Section>
     )

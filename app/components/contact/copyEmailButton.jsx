@@ -10,7 +10,7 @@ const MESSAGES = {
 };
 
 // Recibe el botón principal como hijo para compartir fila y dejar el aviso debajo de ambos.
-export default function CopyEmailButton({ children }) {
+export default function CopyEmailButton({ children, buttonClassName = "w-36" }) {
     const [status, setStatus] = useState("idle");
 
     const copyEmail = async () => {
@@ -26,18 +26,18 @@ export default function CopyEmailButton({ children }) {
 
     return (
         <>
-            <div className="flex flex-wrap items-center gap-4">
+            <div className="flex flex-wrap items-center gap-3 lg:gap-4">
                 {children}
                 <button
                     type="button"
                     onClick={copyEmail}
-                    className="inline-flex justify-center items-center w-44 h-12 text-base font-medium text-fg bg-raised border border-line-strong rounded-lg hover:border-accent hover:text-accent active:bg-surface transition-colors cursor-pointer"
+                    className={`inline-flex justify-center items-center ${buttonClassName} h-12 text-base font-medium text-fg bg-raised border border-line-strong rounded-lg hover:border-accent hover:text-accent active:bg-surface transition-colors cursor-pointer`}
                 >
                     <CopyIcon className="mr-2" />
                     Copy email
                 </button>
             </div>
-            <p role="status" className={`min-h-[3rem] sm:min-h-[1.5rem] mt-3 ${status === "error" ? "text-fg" : "text-accent"}`}>
+            <p role="status" className={`mt-3 empty:mt-0 text-sm lg:absolute lg:left-0 lg:top-full lg:mt-2 ${status === "error" ? "text-fg" : "text-accent"}`}>
                 {MESSAGES[status]}
             </p>
         </>
