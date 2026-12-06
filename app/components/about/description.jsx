@@ -7,9 +7,7 @@ export default function Description() {
         <div className="flex flex-col-reverse lg:flex-row justify-between items-center lg:items-start gap-12 w-full">
             <div className="lg:col-span-2 space-y-6">
                 <p className="text-gray-200 text-lg leading-relaxed">
-                    I care about code that stays easy to change: clear architecture, low technical debt and systems you can
-                    monitor. I&apos;ve applied hexagonal architecture and domain-driven design, set up CI/CD pipelines in the
-                    cloud, and integrated services such as OpenAI and AWS Rekognition into real products.
+                    I have over 4 years of experience building applications, APIs and distributed architectures. My work covers CI/CD, infrastructure as code with Terraform, observability and security, as well as generative AI projects with Azure AI Foundry. I care about software that stays maintainable and scalable.
                 </p>
                 <ul className="flex flex-wrap gap-2 mt-6">
                     {technologies.map((skill) => (

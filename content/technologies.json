@@ -1,29 +1,7 @@
 [
-    "Javascript",
-    "Typescript",
-    "Python",
-    "Java",
-    "ReactJs",
-    "React Native",
-    "Expo",
-    "NextJs",
-    "ViteJs",
-    "Tailwind",
-    "CSS",
-    "NodeJs",
-    "Express",
-    "NestJs",
-    "FastAPI",
-    "SpringBoot",
-    "GraphQL",
-    "Docker",
-    "JWT",
-    "PostgreSQL",
-    "MySQL",
-    "MongoDB",
-    "SQLServer",
-    "Supabase",
-    "GCP",
-    "AWS (S3, EC2)"
-  ]
-  
+    "Python", "FastAPI", "Node.js", "NestJS", "Java", "Spring Boot",
+    "TypeScript", "React", "Next.js", "React Native", "Expo", "Tailwind CSS", "CSS",
+    "PostgreSQL", "MongoDB", "MySQL", "Oracle Database", "Supabase",
+    "Microsoft Azure", "AWS", "Google Cloud", "Docker", "Terraform",
+    "Azure DevOps", "GitHub Actions", "SonarQube"
+]

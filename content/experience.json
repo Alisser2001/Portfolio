@@ -1,26 +1,27 @@
 [
     {
         "company": "Innovati",
-        "role": "Backend Developer",
+        "role": "Backend & Cloud Engineer",
         "start_date": "August 2025",
-        "end_date": "Today",
+        "end_date": "Present",
         "responsibilities": [
-            "Designed and developed scalable microservices using FastAPI, applying hexagonal architecture, dependency injection, and clean code principles.",
-            "Architected backend systems using DDD concepts and design patterns, ensuring modularity, maintainability, and low technical debt.",
-            "Built and optimized APIs and event-driven integrations with a focus on performance, fault tolerance, and observability.",
-            "Implemented and managed cloud-native solutions on Microsoft Azure, including CI/CD pipelines, infrastructure configuration, and service orchestration.",
-            "Improved system reliability, security, and scalability through monitoring, secure configurations, and cloud best practices."
+            "Design, build and deploy backend solutions and cloud architectures on Microsoft Azure for corporate clients, including APIs and microservices with Python and FastAPI.",
+            "Take part in the design of distributed, event-driven architectures using Azure managed services.",
+            "Lead initiatives to automate deployments and provision reproducible cloud environments with Terraform.",
+            "Help define quality and security standards by adding static analysis, automated tests and security checks to CI/CD pipelines.",
+            "Collaborate on generative AI projects with Azure AI Foundry and Azure cognitive services to automate business processes."
         ]
     },
     {
         "company": "BRAI",
-        "role": "Fullstack Developer",
+        "role": "Full Stack Developer",
         "start_date": "January 2025",
-        "end_date": "August 2025",
+        "end_date": "July 2025",
         "responsibilities": [
-            "Designed, implemented, and optimized scalable software solutions for multiple clients and internal projects at a growing tech startup, contributing as one of the key founding developers to the company's product portfolio.",
-            "Led technical architecture using React, TypeScript, Next.js, and Supabase as the main stack, while expanding the company's technological capabilities through implementation of diverse solutions including WordPress, Shopify, React Native, and AWS.",
-            "Delivered custom solutions for external clients, building strong client relationships through technical quality."
+            "Designed and developed web and mobile applications for external clients and internal projects with React, Next.js, React Native and TypeScript.",
+            "Took part in defining frontend and backend architectures for scalable, maintainable products.",
+            "Worked on AWS-based solutions, including image analysis with Amazon Rekognition.",
+            "Integrated Shopify APIs to sync and manage catalogs, products and inventory."
         ]
     },
     {
@@ -29,42 +30,20 @@
         "start_date": "January 2024",
         "end_date": "December 2024",
         "responsibilities": [
-            "Assisted in the development of applications for the Research University Center (SIU) as a Programming Assistant in the Academic Stimulus Program at UdeA, focusing on backend development with Spring Boot.",
-            "Contributed to the implementation of cloud-based solutions using AWS to enhance system capabilities.",
-            "Provided technical support for network infrastructure and equipment, ensuring system operability and reliability."
+            "Developed and maintained institutional applications at the University Research Center (SIU) with Java, Spring Boot and Oracle Database.",
+            "Helped manage the infrastructure supporting research and internal operations, including networks and Windows and Linux servers.",
+            "Maintained, monitored and optimized technology platforms to keep services stable."
         ]
     },
     {
         "company": "InverJara",
-        "role": "Fullstack Developer",
-        "start_date": "June 2023",
+        "role": "Full Stack Developer (Freelance)",
+        "start_date": "April 2023",
         "end_date": "December 2023",
         "responsibilities": [
-            "Developed and deployed a web application using Next.js and JavaScript, integrating NextAuth for authentication and Prisma with PostgreSQL hosted on Vercel.",
-            "Implemented interactive data visualization features, including dynamic charts, tables, and filters for financial analysis.",
-            "Enabled data export capabilities in multiple formats, such as CSV, Excel, and PDF, enhancing user functionality."
-        ]
-    },
-    {
-        "company": "TripBoysGang",
-        "role": "Fullstack Developer",
-        "start_date": "January 2023",
-        "end_date": "June 2023",
-        "responsibilities": [
-            "Contributed to the development of an e-commerce platform for TripBoysGang, utilizing Next.js and TypeScript for the frontend and NestJS with PostgreSQL for the backend.",
-            "Managed containerization and deployment using Docker and Amazon EC2 for scalable application hosting.",
-            "Integrated Amazon S3 for high-resolution image storage and efficient asset management."
-        ]
-    },
-    {
-        "company": "DevsLearning",
-        "role": "Fullstack Developer",
-        "start_date": "June 2022",
-        "end_date": "December 2022",
-        "responsibilities": [
-            "Contributed to the development of Devs Learning, an e-learning platform for online course sales, using React and TypeScript with Material-UI for the frontend.",
-            "Developed backend functionality with Node.js, Express, Sequelize, and PostgreSQL, ensuring efficient data handling.",
-            "Implemented state management with Redux and collaborated in an agile team environment."
+            "Built a custom web application to monitor and analyze financial markets, tailored to the client's operations.",
+            "Implemented querying, visualization and analysis of real-time stock market data.",
+            "Added tools to import and export historical data, using Next.js, React, TypeScript, Supabase and PostgreSQL."
         ]
     },
     {
@@ -73,9 +52,8 @@
         "start_date": "January 2020",
         "end_date": "December 2020",
         "responsibilities": [
-            "Specialized in diagnosing telecommunications networks and maintaining equipment and servers during my internship as a Systems Technician.",
-            "Performed tasks such as fault identification, device configuration, and troubleshooting connectivity issues.",
-            "Conducted preventive and corrective maintenance to ensure optimal system performance."
+            "Managed and maintained technology infrastructure, networks and servers.",
+            "Diagnosed and resolved incidents and configured the services behind daily operations."
         ]
     }
 ]
