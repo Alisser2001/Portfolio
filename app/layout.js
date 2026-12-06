@@ -11,7 +11,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata = {
   title: 'Alidev - Portfolio',
-  description: 'Estiven Muñoz, full stack web developer focused on back-end development with Python and TypeScript. Projects, work experience and contact.',
+  description: 'Estiven Muñoz, software developer focused on APIs, microservices, cloud and DevOps on Microsoft Azure.',
 }
 
 export default function RootLayout({ children }) {

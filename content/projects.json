@@ -48,7 +48,7 @@
     {
         "img": "/InverJara.png",
         "title": "InverJara",
-        "description": "Replica of a financial analysis app: upload data, explore it with interactive charts, pivot tables and filters, and export it.",
+        "description": "Financial analysis app: upload data, explore it with interactive charts, pivot tables and filters, and export it.",
         "link": "https://inver-jara.vercel.app",
         "techs": [
             "Javascript",
