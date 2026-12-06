@@ -33,6 +33,14 @@ export function MenuIcon(props) {
     )
 }
 
+export function ChevronDownIcon(props) {
+    return (
+        <OutlineIcon {...props}>
+            <path d="M6 9l6 6l6 -6" />
+        </OutlineIcon>
+    )
+}
+
 export function CloseIcon(props) {
     return (
         <OutlineIcon {...props}>

@@ -1,7 +1,53 @@
 [
-    "Python", "FastAPI", "Node.js", "NestJS", "Java", "Spring Boot",
-    "TypeScript", "React", "Next.js", "React Native", "Expo", "Tailwind CSS", "CSS",
-    "PostgreSQL", "MongoDB", "MySQL", "Oracle Database", "Supabase",
-    "Microsoft Azure", "AWS", "Google Cloud", "Docker", "Terraform",
-    "Azure DevOps", "GitHub Actions", "SonarQube"
+    {
+        "group": "Frontend",
+        "items": [
+            "TypeScript",
+            "React",
+            "Next.js",
+            "Tailwind CSS",
+            "CSS"
+        ]
+    },
+    {
+        "group": "Mobile",
+        "items": [
+            "React Native",
+            "Expo"
+        ]
+    },
+    {
+        "group": "Backend",
+        "items": [
+            "Python",
+            "FastAPI",
+            "Node.js",
+            "NestJS",
+            "Java",
+            "Spring Boot"
+        ]
+    },
+    {
+        "group": "Databases",
+        "items": [
+            "PostgreSQL",
+            "MongoDB",
+            "MySQL",
+            "Oracle Database",
+            "Supabase"
+        ]
+    },
+    {
+        "group": "Cloud & DevOps",
+        "items": [
+            "Microsoft Azure",
+            "AWS",
+            "Google Cloud",
+            "Docker",
+            "Terraform",
+            "Azure DevOps",
+            "GitHub Actions",
+            "SonarQube"
+        ]
+    }
 ]

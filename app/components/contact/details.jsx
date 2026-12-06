@@ -10,10 +10,7 @@ const PROFILES = [
 
 export default function Details() {
     return (
-        <div className="flex flex-col items-center w-full max-w-2xl text-center">
-            <h3 className="text-2xl font-medium text-fg mb-6">
-                Get In Touch…
-            </h3>
+        <div className="flex flex-col items-start self-start w-full max-w-2xl">
             <p className="text-fg-2 text-lg leading-relaxed mb-8">
                 I&apos;m open to new opportunities. If you have a project, a question or just want to say hello, send me an email.
             </p>
@@ -26,7 +23,7 @@ export default function Details() {
                     Email me
                 </OffsetButton>
             </CopyEmailButton>
-            <ul className="flex flex-wrap justify-center gap-4 mt-4">
+            <ul className="flex flex-wrap gap-4 mt-4 -ml-2">
                 {PROFILES.map(({ href, label, Icon }) => (
                     <li key={label}>
                         <a href={href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 min-h-[44px] px-2 text-fg-2 hover:text-accent transition-colors">

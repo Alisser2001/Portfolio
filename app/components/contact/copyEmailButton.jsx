@@ -26,7 +26,7 @@ export default function CopyEmailButton({ children }) {
 
     return (
         <>
-            <div className="flex flex-wrap justify-center items-center gap-4">
+            <div className="flex flex-wrap items-center gap-4">
                 {children}
                 <button
                     type="button"
