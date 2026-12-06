@@ -29,8 +29,8 @@ function WideTimeline({ jobs }) {
     return (
         <ol className="hidden md:block w-full">
             {jobs.map((job, index) => (
-                <li key={job.company} className="grid grid-cols-[13.5rem_1fr] gap-x-8">
-                    <p className="pt-1.5 font-mono text-xs whitespace-nowrap text-fg-3">{dates(job)}</p>
+                <li key={job.company} className="grid grid-cols-[7.5rem_1fr] gap-x-6">
+                    <p className="pt-1.5 font-mono text-xs leading-relaxed text-fg-3">{dates(job)}</p>
                     <div className={`relative border-l border-line-strong pl-8 ${index < jobs.length - 1 ? "pb-12" : ""}`}>
                         <Node job={job} className="top-2" />
                         <h3 className="text-xl font-medium tracking-tight text-fg">{job.role}</h3>

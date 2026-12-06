@@ -10,7 +10,7 @@ const MESSAGES = {
 };
 
 // Recibe el botón principal como hijo para compartir fila y dejar el aviso debajo de ambos.
-export default function CopyEmailButton({ children }) {
+export default function CopyEmailButton({ children, buttonClassName = "w-36" }) {
     const [status, setStatus] = useState("idle");
 
     const copyEmail = async () => {
@@ -31,7 +31,7 @@ export default function CopyEmailButton({ children }) {
                 <button
                     type="button"
                     onClick={copyEmail}
-                    className="inline-flex justify-center items-center w-36 h-12 text-base font-medium text-fg bg-raised border border-line-strong rounded-lg hover:border-accent hover:text-accent active:bg-surface transition-colors cursor-pointer"
+                    className={`inline-flex justify-center items-center ${buttonClassName} h-12 text-base font-medium text-fg bg-raised border border-line-strong rounded-lg hover:border-accent hover:text-accent active:bg-surface transition-colors cursor-pointer`}
                 >
                     <CopyIcon className="mr-2" />
                     Copy email
