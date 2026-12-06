@@ -3,8 +3,29 @@
 @tailwind utilities;
 
 @layer base {
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    [tabindex]:focus-visible {
+        outline: 2px solid theme("colors.blue.400");
+        outline-offset: 2px;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
     html {
-        @apply scroll-smooth;
+        scroll-behavior: smooth;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
     }
 }
 
@@ -12,7 +33,6 @@ body {
     margin: 0;
     padding: 0;
     background-color: theme("colors.background");
-    overflow-x: hidden;
     font-family: var(--font-jetbrains), "Fira Code", monospace;
     display: flex;
     flex-direction: column;
@@ -47,8 +67,8 @@ textarea::-webkit-scrollbar-button {
 
 body::-webkit-scrollbar-thumb,
 textarea::-webkit-scrollbar-thumb {
-    background-color: #6a6a6a;
+    background-color: theme("colors.gray.400");
     border-radius: 20px;
-    border: 2px solid #6a6a6a;
+    border: 2px solid theme("colors.gray.400");
     margin: 1vw;
 }

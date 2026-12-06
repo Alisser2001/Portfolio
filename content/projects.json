@@ -2,9 +2,7 @@
     {
         "img": "/Ruufe.png",
         "title": "RUUFE",
-        "description": "Web application for warehouse management developed for Ruufe, Latin America's #1 B2C e-commerce hub. Built comprehensive inventory management features and integrated seamlessly with their Shopify platform to streamline operations.",
-        "repo": "https://github.com/Anders1718/ruufe-whs",
-        "link": "https://whs.ruufe.com/login",
+        "description": "Warehouse management web app. I built its inventory management features and integrated them with Shopify to streamline operations.",
         "techs": [
             "Typescript",
             "NextJs",
@@ -15,8 +13,7 @@
     {
         "img": "/Facemark.png",
         "title": "Facemark",
-        "description": "Employee time tracking web application powered by AWS Rekognition facial recognition technology. Features automated clock-in/out through facial recognition, comprehensive metrics generation, and real-time attendance monitoring.",
-        "repo": "https://github.com/jorgeLDmesa/FaceMark",
+        "description": "Employee time tracking with facial recognition: automated clock-in and clock-out with AWS Rekognition, attendance metrics and real-time monitoring.",
         "link": "https://facemark.vercel.app/",
         "techs": [
             "Typescript",
@@ -28,8 +25,7 @@
     {
         "img": "/GioGroupe.png",
         "title": "GioGroupe",
-        "description": "Mobile application for GioGroupe, a premium cocktail and catering services company. Comprehensive event management system featuring client management, staff coordination, service scheduling, pricing management, detailed reporting, and user administration.",
-        "repo": "https://github.com/Alisser2001/gio-groupe",
+        "description": "Mobile app for running catering and cocktail events: clients, staff, scheduling, pricing, reports and user administration.",
         "techs": [
             "Typescript",
             "Expo",
@@ -40,8 +36,7 @@
     {
         "img": "/Papeleo.png",
         "title": "Papeleo",
-        "description": "Document creation and editing web platform that enables users to generate and customize documents from templates. Features advanced document editing capabilities, template management, and integrated OpenAI functionality for enhanced document processing.",
-        "repo": "https://github.com/jorgeLDmesa/doc.papeleo",
+        "description": "Web platform to create and customize documents from templates, with a document editor, template management and OpenAI-powered processing.",
         "link": "https://www.papeleo.co/",
         "techs": [
             "Typescript",
@@ -53,8 +48,7 @@
     {
         "img": "/InverJara.png",
         "title": "InverJara",
-        "description": "Web application for managing and analyzing financial data. It allows you to upload information, view interactive graphs, pivot tables and export data in various formats.",
-        "repo": "https://github.com/Alisser2001/InverJaraClone",
+        "description": "Replica of a financial analysis app: upload data, explore it with interactive charts, pivot tables and filters, and export it.",
         "link": "https://inver-jara.vercel.app",
         "techs": [
             "Javascript",
@@ -66,7 +60,7 @@
     {
         "img": "/DevsLearning.png",
         "title": "Devs Learning",
-        "description": "Platform to sell and take online courses, with features such as user management, course catalog and responsive design. Ideal for online learning.",
+        "description": "Platform to sell and take online courses, with a course catalog and user management. I contributed to its React front end and Node.js back end.",
         "repo": "https://github.com/riverofrancisco/DL",
         "link": "https://devslearning.vercel.app",
         "techs": [
@@ -79,8 +73,7 @@
     {
         "img": "/TripBoysGang.png",
         "title": "Trip Boys Gang",
-        "description": "Online store for TripBoysGang that allows you to manage products, place orders and handle high quality images, ideal for e-commerce.",
-        "repo": "https://github.com/Alisser2001/TBG-Backend",
+        "description": "Online store to manage products, place orders and serve high-resolution images. I contributed to its Next.js front end and NestJS back end.",
         "link": "https://tripboysgang.vercel.app",
         "techs": [
             "Typescript",
@@ -92,7 +85,7 @@
     {
         "img": "/TranslateClone.png",
         "title": "Translate Clone",
-        "description": "Web tool that replicates the functionality of Google Translate, allowing you to translate text in real time with a simple and efficient design.",
+        "description": "Real-time text translation tool modeled on Google Translate, built with React and TypeScript around a simple interface.",
         "repo": "https://github.com/Alisser2001/Clone-Google-Translate",
         "link": "https://clone-google-translate.vercel.app",
         "techs": [
@@ -105,7 +98,7 @@
     {
         "img": "/WeatherApp.png",
         "title": "Weather App",
-        "description": "Application that provides real-time weather information for any location, with an intuitive interface and design adaptable to mobile devices.",
+        "description": "Real-time weather for any location, built with React and Redux in an interface that adapts to mobile screens.",
         "repo": "https://github.com/Alisser2001/Weather-App-Deploy",
         "link": "https://weather-app-deploy-blue.vercel.app",
         "techs": [
