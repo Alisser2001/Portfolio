@@ -8,7 +8,7 @@ import Description from "../components/hero/description";
 export default function Hero() {
     return (
         <Section id="hero" spacing="md:pt-20 pt-28 lg:pt-36" className="min-h-[80dvh] lg:min-h-0">
-            <div className="grid w-full lg:max-w-4xl lg:self-start gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-12">
+            <div className="grid w-full gap-8 lg:grid-cols-2 lg:items-center lg:gap-x-12">
                 <div className="order-2 lg:order-1">
                     <Title />
                     <Description />
