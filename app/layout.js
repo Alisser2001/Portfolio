@@ -1,6 +1,5 @@
 import "../styles/global.css";
 import NavBar from './sections/navbar';
-import { Toaster } from "sonner";
 import { JetBrains_Mono } from "next/font/google";
 
 const jetbrainsMono = JetBrains_Mono({
@@ -21,7 +20,6 @@ export default function RootLayout({ children }) {
       <body>
         <NavBar />
         {children}
-        <Toaster position="bottom-right" expand={false} richColors />
       </body>
     </html>
   )

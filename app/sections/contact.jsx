@@ -1,12 +1,12 @@
 import RevealSection from "../components/revealSection";
 import SectionHeading from "../components/sectionHeading";
-import Form from "../components/contact/form";
+import Details from "../components/contact/details";
 
 export default function Contact() {
     return (
         <RevealSection id="contact">
             <SectionHeading title="Say Hello" align="right" />
-            <Form />
+            <Details />
         </RevealSection>
     )
 }

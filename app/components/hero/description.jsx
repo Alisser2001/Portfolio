@@ -1,10 +1,11 @@
 import OffsetButton from "../offsetButton";
 import { GithubIcon, LinkedinIcon, MailIcon } from "../icons";
+import { EMAIL } from "../contact/email";
 
 const SOCIAL_LINKS = [
     { href: "https://github.com/Alisser2001", label: "GitHub", Icon: GithubIcon },
     { href: "https://www.linkedin.com/in/alisser2001/", label: "LinkedIn", Icon: LinkedinIcon },
-    { href: "#contact", label: "Contact", Icon: MailIcon },
+    { href: `mailto:${EMAIL}`, label: "Email me", Icon: MailIcon },
 ];
 
 export default function Description() {

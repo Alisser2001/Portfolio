@@ -6,6 +6,15 @@ function OutlineIcon({ size = 24, className, children }) {
     )
 }
 
+export function CopyIcon(props) {
+    return (
+        <OutlineIcon {...props}>
+            <path d="M9 9h10a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1H9a1 1 0 0 1 -1 -1V10a1 1 0 0 1 1 -1z" />
+            <path d="M16 9V5a1 1 0 0 0 -1 -1H5a1 1 0 0 0 -1 1v10a1 1 0 0 0 1 1h3" />
+        </OutlineIcon>
+    )
+}
+
 export function DownloadIcon(props) {
     return (
         <OutlineIcon {...props}>
