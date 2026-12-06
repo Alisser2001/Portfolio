@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Section from "../components/section";
-import Description from "../components/hero/description";
 import Technologies from "../components/hero/technologies";
 
 // Cabecera en fila (foto + nombre y lema); debajo, presentación a la izquierda y tecnologías en una tarjeta.
-// En móvil todo va en una columna: foto, nombre, lema, párrafo, botones y tecnologías.
+// El párrafo va arriba, a continuación de la cabecera; desde lg sube a text-xl para acercarse a la altura de la tarjeta.
+// En móvil todo va en una columna: foto, nombre, lema, párrafo y tecnologías.
 // -mb-12 acorta el hueco hasta la sección siguiente (mt-32 → 80px).
 export default function Hero() {
     return (
@@ -28,10 +28,9 @@ export default function Hero() {
                     </div>
                 </header>
                 <div>
-                    <p className="max-w-xl text-fg-2 text-lg leading-relaxed animate-enter" style={{ animationDelay: "120ms" }}>
+                    <p className="max-w-xl text-fg-2 text-lg lg:text-xl leading-relaxed animate-enter" style={{ animationDelay: "120ms" }}>
                         Software developer with over 4 years of experience building APIs, microservices and distributed architectures, mostly on Microsoft Azure, plus web and mobile apps. My work covers CI/CD, infrastructure as code with Terraform, observability, security and generative AI with Azure AI Foundry. I care about software that stays maintainable and scalable.
                     </p>
-                    <Description />
                 </div>
                 <Technologies />
             </div>
