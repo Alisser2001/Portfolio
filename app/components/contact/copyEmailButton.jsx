@@ -37,7 +37,7 @@ export default function CopyEmailButton({ children }) {
                     Copy email
                 </button>
             </div>
-            <p role="status" className={`mt-3 empty:mt-0 text-sm lg:absolute lg:right-0 lg:top-full lg:mt-2 ${status === "error" ? "text-fg" : "text-accent"}`}>
+            <p role="status" className={`mt-3 empty:mt-0 text-sm lg:absolute lg:left-0 lg:top-full lg:mt-2 ${status === "error" ? "text-fg" : "text-accent"}`}>
                 {MESSAGES[status]}
             </p>
         </>
