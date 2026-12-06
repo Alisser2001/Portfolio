@@ -9,7 +9,7 @@ function ProjectLink({ href, children }) {
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex-1 inline-flex items-center justify-center whitespace-nowrap px-2 sm:px-4 py-2 text-sm font-medium bg-transparent border border-blue-400 rounded-lg hover:bg-blue-600 hover:text-white transition-colors duration-200"
+            className="flex-1 inline-flex items-center justify-center whitespace-nowrap px-2 sm:px-4 py-2 text-sm font-medium text-fg bg-raised border border-line-strong rounded-lg hover:border-accent hover:text-accent transition-colors duration-150"
         >
             {children}
         </Link>
@@ -20,7 +20,7 @@ export default function ProjectCard({ project }) {
     const hasLinks = Boolean(project.repo || project.link);
 
     return (
-        <div className="flex flex-col h-full rounded-xl border border-blue-400/30 hover:border-blue-400 transition-colors duration-200 text-blue-400">
+        <div className="flex flex-col h-full rounded-xl border border-line bg-surface hover:border-line-strong transition-colors duration-150">
             <div className="relative overflow-hidden rounded-t-xl">
                 <Image
                     src={project.img}
@@ -31,13 +31,13 @@ export default function ProjectCard({ project }) {
                 />
             </div>
             <div className="flex flex-col flex-1 p-6">
-                <h3 className="text-xl font-bold mb-2">{project.title}</h3>
-                <p className="mb-4 leading-relaxed text-sm text-gray-200">{project.description}</p>
+                <h3 className="text-xl font-medium text-fg mb-2">{project.title}</h3>
+                <p className="mb-4 leading-relaxed text-sm text-fg-2">{project.description}</p>
                 <div className={`flex flex-wrap gap-2 ${hasLinks ? "mb-6" : ""}`}>
                     {project.techs.map((tech) => (
                         <span
                             key={tech}
-                            className={`${TAG_CLASS} px-2.5 py-0.5 text-xs`}
+                            className={`${TAG_CLASS} px-2 py-0.5 text-xs`}
                         >
                             {tech}
                         </span>

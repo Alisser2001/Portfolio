@@ -16,7 +16,7 @@ export default function Options({ jobs, selectedJob, onSelect }) {
 
     return (
         <div className="w-full md:w-[30%] mb-10 md:mb-0">
-            <div role="tablist" aria-label="Where I’ve Worked" className="flex flex-row md:flex-col justify-start md:justify-center items-center h-auto md:border-l-2 md:border-l-blue-400 w-full overflow-x-auto md:overflow-x-hidden">
+            <div role="tablist" aria-label="Where I’ve Worked" className="flex flex-row md:flex-col justify-start md:justify-center items-center h-auto md:border-l-2 md:border-l-line-strong w-full overflow-x-auto md:overflow-x-hidden">
                 {jobs.map((job, index) => {
                     const isSelected = selectedJob.company === job.company;
                     return (
@@ -30,7 +30,7 @@ export default function Options({ jobs, selectedJob, onSelect }) {
                             tabIndex={isSelected ? 0 : -1}
                             onClick={() => onSelect(job)}
                             onKeyDown={(event) => handleKeyDown(event, index)}
-                            className={`rounded-lg md:rounded-none flex flex-row shrink-0 w-auto md:w-full min-w-max md:min-w-0 h-auto py-3 px-5 text-left font-bold text-lg cursor-pointer hover:bg-blue-400 hover:bg-opacity-20 whitespace-nowrap md:whitespace-normal focus-visible:-outline-offset-2 ${isSelected ? "bg-blue-400 bg-opacity-20 md:border-l-4 border-b-0 border-blue-400 md:border-l-blue-400 text-blue-400" : ""}`}
+                            className={`rounded-lg md:rounded-none flex flex-row shrink-0 w-auto md:w-full min-w-max md:min-w-0 h-auto py-3 px-5 text-left font-medium text-base cursor-pointer hover:bg-surface whitespace-nowrap md:whitespace-normal focus-visible:-outline-offset-2 ${isSelected ? "bg-raised md:border-l-4 border-b-0 md:border-l-accent text-accent" : "text-fg-2"}`}
                         >
                             {job.company}
                         </button>

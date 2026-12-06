@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import experience from "../../content/experience.json";
-import RevealSection from "../components/revealSection";
+import Section from "../components/section";
 import SectionHeading from "../components/sectionHeading";
 import Options from "../components/experience/options";
 import Description from "../components/experience/description";
@@ -9,7 +9,7 @@ import Description from "../components/experience/description";
 export default function Experience() {
     const [selectedJob, setSelectedJob] = useState(experience[0]);
     return (
-        <RevealSection id="experience">
+        <Section id="experience">
             <SectionHeading title="Where I’ve Worked" />
             <div className="flex flex-col md:flex-row justify-between items-start w-full h-auto">
                 <Options jobs={experience} selectedJob={selectedJob} onSelect={setSelectedJob} />
@@ -23,6 +23,6 @@ export default function Experience() {
                     <Description key={selectedJob.company} job={selectedJob} />
                 </section>
             </div>
-        </RevealSection>
+        </Section>
     )
 }
